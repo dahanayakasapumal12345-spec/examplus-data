@@ -1385,7 +1385,7 @@
     ],
     "correctIndex": 0,
     "explanation": "JSON හි `[ ]` මගින් array/list එකක්ද, `{ }` මගින් object එකක්ද නිරූපණය කෙරේ.",
-    "deepExplanation": "ඔබේ `questions` array එක `gk_latest.json` තුළ `[ ... ]` ලෙස සකස් කර ඇත."
+    "deepExplanation": "JSON හි [ ] (Square brackets) භාවිත කරන්නේ අනුපිළිවෙළින් තැබූ අගයන් සමූහයක් (Ordered list/Array) පෙන්වීමටයි. උදාහරණයක් ලෙස [\"A\", \"B\", \"C\"] යනු array එකකි. ඊට වෙනස්ව { } (Curly braces) යොදා ගන්නේ key-value යුගල ඇති object එකක් සඳහා වන අතර, ( ) සහ < > JSON දත්ත ව්‍යුහයේ array ලෙස භාවිත නොකෙරේ."
   },
   {
     "id": 10100,
